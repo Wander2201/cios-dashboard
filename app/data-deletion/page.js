@@ -42,9 +42,8 @@ export default function DataDeletion() {
         de usuario de Instagram de la cuenta conectada para poder ubicar y borrar tu información.
       </p>
       <div style={S.contact}>
-        <p style={{ ...S.p, marginBottom: 4 }}>Creator Intelligence OS</p>
-        <p style={{ ...S.p, marginBottom: 0 }}>Correo: hvargas@masquefinanzas.com</p>
-      </div>
+        <p style={{ ...S.p, marginBottom: 0 }}>Creator Intelligence OS</p>
+        </div>
 
       <h2 style={S.h2}>Qué se elimina</h2>
       <p style={S.p}>
