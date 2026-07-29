@@ -98,9 +98,8 @@ export default function PrivacyPolicy() {
 
       <h2 style={S.h2}>9. Contacto</h2>
       <div style={S.contact}>
-        <p style={{ ...S.p, marginBottom: 4 }}>Creator Intelligence OS</p>
-        <p style={{ ...S.p, marginBottom: 0 }}>Correo: hvargas@masquefinanzas.com</p>
-      </div>
+        <p style={{ ...S.p, marginBottom: 0 }}>Creator Intelligence OS</p>
+        </div>
     </div>
   );
 }
